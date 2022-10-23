@@ -1,87 +1,10 @@
 ---
-title: "Diretrizes para Prevenção de Lesão por Pressão"
-author: "Long Life Learnig"
-abstract: "Este relatório descreve o diretrizes operacionais padrão sobre Prevenção de Lesão por Pressão"
-date: "Última atualização em `r format (Sys.time(), '%d / %m / %Y às %H:%M horas.')`"
-output: 
-  prettydoc::html_pretty:
-    theme: leonids
-    highlight: github
-    toc: true
-    toc_depth: 3
-link-citations: TRUE
-editor_options: 
-  markdown: 
-    wrap: 72
+# "Diretrizes para Prevenção de Lesão por Pressão"
+
 ---
 
-![](https://thumbs.gfycat.com/FloweryThornyAsianelephant-max-1mb.gif){.illustration
-style="top: 10px; right: 20px; position: absolute" width="80"}
+![](https://thumbs.gfycat.com/FloweryThornyAsianelephant-max-1mb.gif)
 
-```{css didact, include = FALSE}
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-</style>
-```
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(eval = TRUE,            # Avalia code chunk
-                      echo = FALSE,           # Aparece source code na saída
-                      include = TRUE,         # Inclui qualquer coisa code chunk na saída
-                      warning = FALSE,        # Aparece menssagem de avisos
-                      message = FALSE,        # Aparece mensagem de erro
-                      collapse = FALSE,        # Aparece saída de texto e source code em único code block
-                      cache = FALSE,          # Avalia o code chunk em cada compilação
-                      fig.pos = "H",          # Posição da figura
-                      fig.align = "center",   # Alinhamento da figura
-                      fig.height = 7,         # Tamanho da altura da figura
-                      fig.width = 12          # Tamanho do comprimento da figura
-                      )           
-```
-
-```{r pacotes}
-if (!require("pacman")) install.packages("pacman")
-pacman::p_load(pacman,      
-               magrittr, 
-               rio, 
-               tidyverse, 
-               ggpubr,
-               gridExtra,
-               readxl, 
-               openxlsx, 
-               writexl,
-               googlesheets4, 
-               tiff,
-               htmlwidgets,
-               googledrive,
-               lubridate,
-               ggmap, 
-               data.table, 
-               fst, 
-               kableExtra, 
-               Hmisc,
-               jsonlite, 
-               httr, 
-               highcharter, 
-               Quandl,
-               DT, 
-               ids, 
-               uuid, 
-               qrcode,
-               sampling,
-               knitr,
-               tinytex,
-               rcompanion, 
-               effectsize, 
-               rstatix,
-               dunn.test,
-               FSA,
-               ape,
-               usethis,
-               extrafont,
-               DiagrammeR)
-               
-```
 
 ------------------------------------------------------------------------
 
@@ -1066,12 +989,6 @@ outras fontes de umidade: **extravasamento de drenos sobre a pele**,
 **exsudato de feridas**, **suor** e **extravasamento de linfa** em
 pacientes com anasarca que são potencialmente irritantes para a pele.
 
-```{=html}
-<style>
-div.blue1 { background-color:#e6f0ff; border-radius: 5px; padding: 20px;text-align: left;}
-</style>
-```
-::: blue1
 Proteger a pele da exposição à umidade excessiva através do uso de
 produtos barreira de forma a reduzir o risco de danos, utilizando:
 
@@ -1988,94 +1905,4 @@ protocolo.
 45. [WOUNDCLINIC. Awareness of COVID-19 Skin and Mucosal Manifestations.2021. Acesso: <https://www.hmpgloballearningnetwork.com/site/twc/awareness-covid-19-skin-and-mucosal-manifestations> 20/01/22 às 10:02.](https://www.hmpgloballearningnetwork.com/site/twc/awareness-covid-19-skin-and-mucosal-manifestations)
 
 46. [BARBOSA, S.J., SOARES, S.C.L., QUEIROZ, A.G.S., et al.Lesão por pressão relacionada a dispositivos médicos em unidade de terapia intensiva.Revista eletrônica Acervo Saúde. REAS. Cacoal-RO. Vol. 13 (11), 2021.](https://acervomais.com.br/index.php/saude/article/view/9093)
-
-# Informações de Contato
-
--   Web: <https://www.preventsenior.com.br>
-
--   Email:
-    [priscila.pacheco\@preventsenior.com.br](mailto:antonio.sergio@preventsenior.com.br){.email}
-
--   Phone: +55 (11) 99556 3262
-
--   Email:
-    [camila.velludo\@preventsenior.com.br](mailto:antonio.sergio@preventsenior.com.br){.email}
-
--   Email:
-    [ana.galdino\@preventsenior.com.br](mailto:antonio.sergio@preventsenior.com.br){.email}
-
-```{=html}
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;text-align: text-align: center;}
-</style>
-```
-::: blue
-<p style="text-align: center;">
-
-[<b>Sistema de Gestão da Qualidade, Prevent Senior,
-2022.</b>]{style="color: #004c6e;"}
-
-</p>
-
-<!-- The <b> tag specifies bold text without any extra importance.  -->
-:::
-
-<p style="text-align: center;">
-
-A work by <a href="https://rmarkdown.rstudio.com/">R Markdown</a>
-
-</p>
-
-</p>
-
-<p style="text-align:center;">
-
-![](https://www.rstudio.com/assets/img/icon-rstudio.svg){width="10%"}
-![](https://www.rstudio.com/assets/img/icon-rstudio-team.svg){width="10%"}
-![](https://www.rstudio.com/assets/img/icon-connect.svg){width="10%"}
-![](https://rmarkdown.rstudio.com/docs/reference/figures/logo.png){width="10%"}
-
-</p>
-
-<p style="text-align: center;">
-
-[<en>RStudio 2022.02.1 Build 461 © 2009-2022 RStudio,
-PBC.</en>]{style="color: ##004c6e;"}
-
-</p>
-
-</p>
-
-<hr>
-
-------------------------------------------------------------------------
-
-```{r include=TRUE, fig.pos = "H",fig.align = "center", fig.height = 2,fig.width = 4}
-id_generation <- UUIDgenerate()
-qr <- qr_code(id_generation)
-plot(qr)
-```
-
-</p>
-
-```{=html}
-<p style = "text-align: center";>
-UUID:`r id_generation`
-</p>
-```
-Rodapé
-© 2022 GitHub, Inc.
-Navegação no rodapé
-[Termos](https://docs.github.com/en/github/site-policy/github-terms-of-service)
-[Privacidade](https://docs.github.com/en/github/site-policy/github-privacy-statement)
-[Segurança](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Documentos](https://docs.github.com/)
-[Entre em contato com o GitHub](https://support.github.com/?tags=dotcom-footer)
-[Preços](https://github.com/pricing)
-[API](https://docs.github.com/)
-[Treinamento](https://services.github.com/)
-[Blogue](https://github.blog/)
-[Sobre](https://github.com/about)
-teste/Diretrizes-para-Prevenção-de-Lesão-por-Pressão.Rmd at gh-pages · elianeLLL/teste
 
